@@ -1,8 +1,8 @@
 === Light Modal Block ===
 Contributors:      cloudcatch, dkjensen
 Tags:              block, modal, popup, lightbox, gutenberg, full-site-editing
-Tested up to:      7.1
-Stable tag:        1.10.0
+Tested up to:      7.2
+Stable tag:        1.11.0
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP:      7.0
@@ -36,11 +36,14 @@ The Light Modal block uses a modified version of the [Micromodal](https://github
 
 == Changelog ==
 
-= 1.10.0 =
+= 1.11.0 =
+* Enhancement: Add `aria-label="Close"` to the close button for improved accessibility
+
+= 1.11.0 =
 * Enhancement: Modals inside the WooCommerce Product Template open the product that was clicked, instead of always showing the first product
 * Fix: Close button reliably closes the modal when clicking the icon inside the button
 
-= 1.10.0 =
+= 1.9.2 =
 * Fix: Prevent page scrolling when clicking an anchor which triggers opening a modal
 
 = 1.9.1 =
